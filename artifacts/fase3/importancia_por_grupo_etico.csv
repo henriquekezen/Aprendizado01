@@ -1,0 +1,7 @@
+grupo_etico,mutual_info_total,chi2_total,tree_importance_total,n_features,pct_com_asterisco,tree_importance_pct,mutual_info_pct
+socioeconomica,0.240355,245.60530000000003,0.28159644,66,0.0,28.16,86.22
+operacional,0.013431,335.0192,0.27961215,30,0.0,27.96,4.82
+perfil_residencial_familiar,0.012457,149.8853,0.17454955,21,0.0,17.45,4.47
+idade_controlada,0.009951,340.564,0.13167109999999999,7,1.0,13.17,3.57
+geografia_agregada,0.001569,48.754400000000004,0.07871961999999999,5,1.0,7.87,0.56
+estabilidade_mobilidade,0.001018,21.9272,0.05385113,5,1.0,5.39,0.37

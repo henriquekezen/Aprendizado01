@@ -1,0 +1,34 @@
+{
+  "fase": 3,
+  "random_state": 42,
+  "input_matrix_shape": [
+    20000,
+    134
+  ],
+  "n_features": 134,
+  "n_near_constant": 0,
+  "n_very_rare": 44,
+  "tree_model": "ExtraTreesClassifier",
+  "tree_n_estimators": 500,
+  "statistical_methods": [
+    "mutual_info_classif",
+    "chi2"
+  ],
+  "candidate_sets": {
+    "variaveis_auditoria_referencia": 20000,
+    "features_sem_sensiveis": 134,
+    "features_sem_sensiveis_sem_geografia": 124,
+    "features_balanceadas": 134
+  },
+  "alerts": [
+    "ALERTA: variavel com asterisco `faixa_etaria` aparece no top 25% (rank medio = 1.7). Requer teste de ablacao na Fase 4.",
+    "ALERTA: variavel com asterisco `regiao_reside` aparece no top 25% (rank medio = 6.7). Requer teste de ablacao na Fase 4."
+  ],
+  "top5_variables_by_tree_importance": [
+    "faixa_etaria",
+    "dia_vencimento",
+    "possui_telefone_residencial",
+    "estado_civil",
+    "ocupacao"
+  ]
+}
