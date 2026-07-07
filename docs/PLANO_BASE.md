@@ -300,12 +300,13 @@ Isso evita que tenhamos sorte ou azar numa divisão específica e nos dá uma es
 ├── data/                              # Dados do projeto
 │   ├── conjunto_de_treinamento.csv    # 20.000 amostras com resultado ✅ (Fase 1)
 │   ├── dicionario_de_dados.xlsx       # Descrição das colunas ✅ (Fase 1)
-│   ├── exemplo_arquivo_de_saida.csv   # Formato de submissão ✅ (Fase 1)
+│   ├── exemplo_arquivo_respostas.csv  # Formato de submissão ✅ (Fase 1)
 │   └── conjunto_de_teste.csv          # 5.000 amostras sem resultado ❌ (só na Fase 5)
 │
 ├── src/                               # Scripts Python
 │   ├── fase1_exploracao.py
 │   ├── fase2_preprocessamento.py
+│   ├── fase2_transformers.py          # Transformers customizados (sklearn-compatible)
 │   ├── fase3_selecao_atributos.py
 │   ├── fase4_modelagem.py
 │   └── fase5_otimizacao.py
@@ -323,6 +324,14 @@ Isso evita que tenhamos sorte ou azar numa divisão específica e nos dá uma es
 │   ├── fase1/
 │   ├── fase3/
 │   └── fase5/
+│
+├── artifacts/                         # Artefatos serializados por fase
+│   └── fase2/
+│       ├── preprocessador.joblib      # Pipeline sklearn serializado
+│       ├── X_treino_processado.npz    # Matriz de features (esparsa)
+│       ├── y_treino.csv               # Variável alvo isolada
+│       ├── features_processadas.csv   # Nomes das 1853 features
+│       └── metadata.json             # Metadados e parâmetros da execução
 │
 ├── submissions/                       # Arquivos de submissão ao Kaggle
 │   └── submission_v1.csv
@@ -367,6 +376,7 @@ E-mail de entrega: heraldo@poli.ufrj.br
 | 02/07/2026 | Incluir treinamento + dicionário + exemplo de saída desde o início | Necessários para entendimento e planejamento |
 | 02/07/2026 | Documentar tudo (erros, tentativas, raciocínios) | Relatório deve refletir o processo completo de aprendizado |
 | 02/07/2026 | Testar 5 tipos de modelos | Abordagem comparativa maximiza chances de bom resultado |
+| 02/07/2026 | Criar pasta `artifacts/` para artefatos serializados por fase | Pipelines, matrizes e metadados devem ser persistidos em disco para reutilização entre fases e reprodutibilidade, evitando reprocessamento e data leakage |
 
 ---
 

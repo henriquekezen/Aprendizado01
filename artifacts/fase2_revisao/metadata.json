@@ -1,0 +1,114 @@
+{
+  "random_state": 42,
+  "target": "inadimplente",
+  "id_column": "id_solicitante",
+  "input_rows": 20000,
+  "input_columns": 42,
+  "pipeline_version": "fase2_revisao_balanceada",
+  "sensitive_audit_only": [
+    "sexo",
+    "nacionalidade",
+    "estado_onde_nasceu"
+  ],
+  "proxy_audit_only": [
+    "idade",
+    "estado_onde_reside",
+    "estado_onde_trabalha",
+    "codigo_area_telefone_residencial",
+    "codigo_area_telefone_trabalho",
+    "local_onde_reside",
+    "local_onde_trabalha"
+  ],
+  "constant_or_non_predictive": [
+    "id_solicitante",
+    "grau_instrucao",
+    "possui_telefone_celular"
+  ],
+  "numeric_columns": [
+    "qtde_dependentes",
+    "meses_na_residencia",
+    "renda_mensal_regular",
+    "renda_extra",
+    "qtde_contas_bancarias",
+    "qtde_contas_bancarias_especiais",
+    "valor_patrimonio_pessoal",
+    "meses_no_trabalho"
+  ],
+  "categorical_columns": [
+    "produto_solicitado",
+    "dia_vencimento",
+    "forma_envio_solicitacao",
+    "tipo_endereco",
+    "estado_civil",
+    "possui_telefone_residencial",
+    "tipo_residencia",
+    "possui_email",
+    "possui_cartao_visa",
+    "possui_cartao_mastercard",
+    "possui_cartao_diners",
+    "possui_cartao_amex",
+    "possui_outros_cartoes",
+    "possui_carro",
+    "vinculo_formal_com_empresa",
+    "possui_telefone_trabalho",
+    "profissao",
+    "ocupacao",
+    "profissao_companheiro",
+    "grau_instrucao_companheiro",
+    "faixa_etaria",
+    "regiao_reside",
+    "mora_onde_nasceu",
+    "trabalha_onde_reside"
+  ],
+  "log_columns": [
+    "renda_mensal_regular",
+    "renda_extra",
+    "valor_patrimonio_pessoal",
+    "qtde_dependentes",
+    "meses_na_residencia",
+    "meses_no_trabalho"
+  ],
+  "outlier_columns": [
+    "qtde_dependentes",
+    "meses_na_residencia",
+    "renda_mensal_regular",
+    "renda_extra",
+    "valor_patrimonio_pessoal",
+    "meses_no_trabalho"
+  ],
+  "asterisk_variables": [
+    "faixa_etaria",
+    "mora_onde_nasceu",
+    "regiao_reside",
+    "trabalha_onde_reside"
+  ],
+  "age_labels": [
+    "<18",
+    "18-24",
+    "25-34",
+    "35-44",
+    "45-54",
+    "55-64",
+    "65+"
+  ],
+  "outlier_thresholds_p99": {
+    "qtde_dependentes": 5.0,
+    "meses_na_residencia": 45.0,
+    "renda_mensal_regular": 3685.149999999976,
+    "renda_extra": 746.0399999999936,
+    "valor_patrimonio_pessoal": 50000.0,
+    "meses_no_trabalho": 0.0
+  },
+  "validation": {
+    "linhas": 20000,
+    "colunas": 134,
+    "alvo_linhas": 20000,
+    "sem_nan": true,
+    "formato_matriz": "csr",
+    "densidade": 0.219093,
+    "features_nomeadas": 134,
+    "features_unicas": true,
+    "variaveis_proibidas_na_matriz": [],
+    "sem_variaveis_proibidas_na_matriz": true
+  }
+}

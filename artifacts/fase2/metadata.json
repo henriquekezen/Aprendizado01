@@ -1,0 +1,90 @@
+{
+  "random_state": 42,
+  "target": "inadimplente",
+  "id_column": "id_solicitante",
+  "input_rows": 20000,
+  "input_columns": 42,
+  "dropped_columns": [
+    "id_solicitante",
+    "grau_instrucao",
+    "possui_telefone_celular"
+  ],
+  "numeric_base_columns": [
+    "idade",
+    "qtde_dependentes",
+    "meses_na_residencia",
+    "renda_mensal_regular",
+    "renda_extra",
+    "qtde_contas_bancarias",
+    "qtde_contas_bancarias_especiais",
+    "valor_patrimonio_pessoal",
+    "meses_no_trabalho"
+  ],
+  "categorical_columns": [
+    "produto_solicitado",
+    "dia_vencimento",
+    "forma_envio_solicitacao",
+    "tipo_endereco",
+    "sexo",
+    "estado_civil",
+    "nacionalidade",
+    "estado_onde_nasceu",
+    "estado_onde_reside",
+    "possui_telefone_residencial",
+    "codigo_area_telefone_residencial",
+    "tipo_residencia",
+    "possui_email",
+    "possui_cartao_visa",
+    "possui_cartao_mastercard",
+    "possui_cartao_diners",
+    "possui_cartao_amex",
+    "possui_outros_cartoes",
+    "possui_carro",
+    "vinculo_formal_com_empresa",
+    "estado_onde_trabalha",
+    "possui_telefone_trabalho",
+    "codigo_area_telefone_trabalho",
+    "profissao",
+    "ocupacao",
+    "profissao_companheiro",
+    "grau_instrucao_companheiro",
+    "local_onde_reside",
+    "local_onde_trabalha"
+  ],
+  "log_columns": [
+    "renda_mensal_regular",
+    "renda_extra",
+    "valor_patrimonio_pessoal",
+    "qtde_dependentes",
+    "meses_na_residencia",
+    "meses_no_trabalho"
+  ],
+  "outlier_columns": [
+    "idade",
+    "qtde_dependentes",
+    "meses_na_residencia",
+    "renda_mensal_regular",
+    "renda_extra",
+    "valor_patrimonio_pessoal",
+    "meses_no_trabalho"
+  ],
+  "outlier_thresholds_p99": {
+    "idade": 80.0,
+    "qtde_dependentes": 5.0,
+    "meses_na_residencia": 45.0,
+    "renda_mensal_regular": 3685.149999999976,
+    "renda_extra": 746.0399999999936,
+    "valor_patrimonio_pessoal": 50000.0,
+    "meses_no_trabalho": 0.0
+  },
+  "validation": {
+    "linhas": 20000,
+    "colunas": 1853,
+    "alvo_linhas": 20000,
+    "sem_nan": true,
+    "formato_matriz": "csr",
+    "densidade": 0.019072,
+    "features_nomeadas": 1853,
+    "features_unicas": true
+  }
+}
