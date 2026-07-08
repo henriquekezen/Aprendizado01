@@ -1,0 +1,104 @@
+{
+  "fase": 5,
+  "modelo": "LGBMClassifier",
+  "base": "fase2_0_original",
+  "estrategia": "ensemble_folds",
+  "performance_first": true,
+  "ethical_final_model": false,
+  "test_path": "data\\conjunto_de_teste (1).csv",
+  "thresholds": [
+    0.49,
+    0.5
+  ],
+  "n_splits": 5,
+  "random_state": 42,
+  "n_features": 1853,
+  "train_shape": [
+    20000,
+    1853
+  ],
+  "test_shape": [
+    5000,
+    1853
+  ],
+  "best_iterations": [
+    250,
+    185,
+    105,
+    180,
+    137
+  ],
+  "metrics_summary": [
+    {
+      "threshold": 0.49,
+      "accuracy": 0.605,
+      "precision": 0.593383,
+      "recall": 0.6672,
+      "f1": 0.62813,
+      "roc_auc": 0.64521,
+      "tn": 5428,
+      "fp": 4572,
+      "fn": 3328,
+      "tp": 6672
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.604,
+      "precision": 0.597342,
+      "recall": 0.6382,
+      "f1": 0.617095,
+      "roc_auc": 0.64521,
+      "tn": 5698,
+      "fp": 4302,
+      "fn": 3618,
+      "tp": 6382
+    }
+  ],
+  "submissions_summary": [
+    {
+      "threshold": 0.49,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_ensemble_folds_thr_049.csv",
+      "classe_0": 2182,
+      "classe_1": 2818,
+      "classe_0_pct": 43.64,
+      "classe_1_pct": 56.36,
+      "mudancas_vs_modelo_unico_050": 309
+    },
+    {
+      "threshold": 0.5,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_ensemble_folds_thr_050.csv",
+      "classe_0": 2323,
+      "classe_1": 2677,
+      "classe_0_pct": 46.46,
+      "classe_1_pct": 53.54,
+      "mudancas_vs_modelo_unico_050": 282
+    }
+  ],
+  "probability_summary": [
+    {
+      "estatistica": "min",
+      "valor": 0.104162
+    },
+    {
+      "estatistica": "p25",
+      "valor": 0.408163
+    },
+    {
+      "estatistica": "media",
+      "valor": 0.498269
+    },
+    {
+      "estatistica": "mediana",
+      "valor": 0.51176
+    },
+    {
+      "estatistica": "p75",
+      "valor": 0.597251
+    },
+    {
+      "estatistica": "max",
+      "valor": 0.834856
+    }
+  ],
+  "lightgbm_version": "4.6.0"
+}

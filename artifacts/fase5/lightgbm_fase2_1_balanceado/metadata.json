@@ -1,0 +1,123 @@
+{
+  "fase": 5,
+  "modelo": "LGBMClassifier",
+  "base": "fase2_1_balanceado",
+  "performance_first": false,
+  "ethical_final_model": true,
+  "test_path": "data\\conjunto_de_teste (1).csv",
+  "submission_path": "submissions\\submissao_lightgbm_fase2_1_balanceado.csv",
+  "threshold": 0.5,
+  "n_estimators": 101,
+  "n_features": 134,
+  "train_shape": [
+    20000,
+    134
+  ],
+  "test_shape": [
+    5000,
+    134
+  ],
+  "prediction_distribution": [
+    {
+      "inadimplente": 0,
+      "quantidade": 2301,
+      "percentual": 46.02
+    },
+    {
+      "inadimplente": 1,
+      "quantidade": 2699,
+      "percentual": 53.98
+    }
+  ],
+  "probability_summary": [
+    {
+      "estatistica": "min",
+      "valor": 0.151501
+    },
+    {
+      "estatistica": "p25",
+      "valor": 0.431949
+    },
+    {
+      "estatistica": "media",
+      "valor": 0.498037
+    },
+    {
+      "estatistica": "mediana",
+      "valor": 0.511486
+    },
+    {
+      "estatistica": "p75",
+      "valor": 0.577377
+    },
+    {
+      "estatistica": "max",
+      "valor": 0.822031
+    }
+  ],
+  "in_sample_metrics": [
+    {
+      "metrica": "accuracy",
+      "valor": 0.6495
+    },
+    {
+      "metrica": "precision",
+      "valor": 0.63698
+    },
+    {
+      "metrica": "recall",
+      "valor": 0.6952
+    },
+    {
+      "metrica": "f1",
+      "valor": 0.664818
+    },
+    {
+      "metrica": "roc_auc",
+      "valor": 0.713409
+    }
+  ],
+  "cv_metrics_reference": [
+    {
+      "experimento": "balanceado",
+      "metrica": "accuracy",
+      "media": 0.5882,
+      "desvio_padrao": 0.010644,
+      "min": 0.57325,
+      "max": 0.5985
+    },
+    {
+      "experimento": "balanceado",
+      "metrica": "precision",
+      "media": 0.580873,
+      "desvio_padrao": 0.011187,
+      "min": 0.56614,
+      "max": 0.592142
+    },
+    {
+      "experimento": "balanceado",
+      "metrica": "recall",
+      "media": 0.6346,
+      "desvio_padrao": 0.005628,
+      "min": 0.627,
+      "max": 0.6425
+    },
+    {
+      "experimento": "balanceado",
+      "metrica": "f1",
+      "media": 0.6065,
+      "desvio_padrao": 0.006891,
+      "min": 0.595018,
+      "max": 0.61189
+    },
+    {
+      "experimento": "balanceado",
+      "metrica": "roc_auc",
+      "media": 0.627939,
+      "desvio_padrao": 0.017287,
+      "min": 0.606571,
+      "max": 0.649219
+    }
+  ],
+  "lightgbm_version": "4.6.0"
+}

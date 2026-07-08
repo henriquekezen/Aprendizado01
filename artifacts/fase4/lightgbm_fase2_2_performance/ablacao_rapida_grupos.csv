@@ -1,0 +1,7 @@
+variante,n_features,accuracy,accuracy_std,roc_auc,f1
+all_fase2_2,1900,0.60225,0.012748,0.642884,0.614633
+original_only_inside_2_2,1853,0.604,0.01428,0.645096,0.617
+original_plus_engineered_core,1884,0.60475,0.011197,0.643818,0.617899
+drop_engineered_age_geo,1884,0.60475,0.011197,0.643818,0.617899
+drop_contact_bins,1897,0.60445,0.011447,0.642875,0.617195
+drop_engineered_logs_flags,1889,0.6017,0.013601,0.643299,0.614637

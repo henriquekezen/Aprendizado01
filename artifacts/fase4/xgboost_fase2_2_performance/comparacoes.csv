@@ -1,0 +1,6 @@
+metrica,xgboost_media,xgboost_desvio,lightgbm_fase2_2_media,lightgbm_fase2_2_desvio,delta_vs_lightgbm_fase2_2_pp,lightgbm_fase2_0_media,lightgbm_fase2_0_desvio,delta_vs_lightgbm_fase2_0_pp
+accuracy,0.6027,0.01508,0.60475,0.011197,-0.205,0.604,0.01428,-0.13
+precision,0.594997,0.014601,0.598073,0.011037,-0.308,0.597437,0.013593,-0.244
+recall,0.644,0.019039,0.6393,0.017736,0.47,0.6382,0.023088,0.58
+f1,0.618429,0.014188,0.617899,0.011499,0.053,0.617,0.01525,0.143
+roc_auc,0.646591,0.016508,0.643818,0.01348,0.277,0.645096,0.016686,0.15

@@ -1,0 +1,16 @@
+experimento,descricao,modelo,fold,n_features,accuracy,precision,recall,f1,roc_auc
+com_faixa_etaria,features balanceadas atuais,logistica,1,134,0.58975,0.5832946635730858,0.6285,0.6050541516245488,0.625909625
+com_faixa_etaria,features balanceadas atuais,logistica,2,134,0.6005,0.5980487804878049,0.613,0.6054320987654321,0.6457546249999999
+com_faixa_etaria,features balanceadas atuais,logistica,3,134,0.57425,0.5698166431593794,0.606,0.5873515871092804,0.6003933750000001
+com_faixa_etaria,features balanceadas atuais,logistica,4,134,0.59075,0.5894529324790537,0.598,0.5936957061305534,0.62352425
+com_faixa_etaria,features balanceadas atuais,logistica,5,134,0.57325,0.5703988467083133,0.5935,0.581720166625827,0.59907075
+sem_idade,remove faixa_etaria,logistica,1,127,0.576,0.5751730959446093,0.5815,0.5783192441571358,0.606916
+sem_idade,remove faixa_etaria,logistica,2,127,0.58425,0.5840399002493766,0.5855,0.584769038701623,0.62644025
+sem_idade,remove faixa_etaria,logistica,3,127,0.5595,0.5577109602327837,0.575,0.5662235352043329,0.583180875
+sem_idade,remove faixa_etaria,logistica,4,127,0.57275,0.5753495598135681,0.5555,0.5652505723734419,0.5998653749999999
+sem_idade,remove faixa_etaria,logistica,5,127,0.56175,0.5619047619047619,0.5605,0.5612015018773466,0.5853615000000001
+com_idade_bruta,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,logistica,1,128,0.58925,0.5845570819516817,0.617,0.6003405497445877,0.62573075
+com_idade_bruta,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,logistica,2,128,0.6035,0.6015701668302257,0.613,0.6072313026250619,0.64337975
+com_idade_bruta,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,logistica,3,128,0.5685,0.5642589118198874,0.6015,0.5822846079380445,0.595094
+com_idade_bruta,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,logistica,4,128,0.59225,0.5912011863568957,0.598,0.5945811583395476,0.6208292499999999
+com_idade_bruta,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,logistica,5,128,0.57875,0.5763451284537082,0.5945,0.5852818114693576,0.60224425

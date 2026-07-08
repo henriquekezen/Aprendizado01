@@ -1,0 +1,15 @@
+modelo,variavel_auditoria,pior_grupo_n_min_50,n,accuracy_grupo,accuracy_global,gap_abs_accuracy,taxa_real_inadimplencia,taxa_prevista_inadimplencia
+regressao_logistica,estado_onde_nasceu,RO,53,0.509434,0.5857,0.076266,0.566038,0.415094
+regressao_logistica,faixa_etaria,65+,1906,0.66212,0.5857,0.07642,0.417629,0.273872
+regressao_logistica,mora_onde_nasceu,nao,4859,0.583865,0.5857,0.001835,0.488372,0.479317
+regressao_logistica,nacionalidade,0,808,0.553218,0.5857,0.032482,0.498762,0.475248
+regressao_logistica,regiao_reside,Sul,2851,0.624693,0.5857,0.038993,0.449667,0.336724
+regressao_logistica,sexo,M,7722,0.570189,0.5857,0.015511,0.518519,0.487827
+regressao_logistica,trabalha_onde_reside,sim,6294,0.568478,0.5857,0.017222,0.519225,0.576422
+random_forest,estado_onde_nasceu,AP,102,0.656863,0.58585,0.071013,0.470588,0.558824
+random_forest,faixa_etaria,65+,1906,0.666842,0.58585,0.080992,0.417629,0.337356
+random_forest,mora_onde_nasceu,nao,4859,0.58119,0.58585,0.00466,0.488372,0.495575
+random_forest,nacionalidade,0,808,0.543317,0.58585,0.042533,0.498762,0.490099
+random_forest,regiao_reside,Sul,2851,0.628201,0.58585,0.042351,0.449667,0.440547
+random_forest,sexo,M,7722,0.577182,0.58585,0.008668,0.518519,0.516317
+random_forest,trabalha_onde_reside,nao,133,0.541353,0.58585,0.044497,0.586466,0.699248

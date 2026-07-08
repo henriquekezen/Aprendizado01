@@ -1,0 +1,99 @@
+{
+  "modelo_base": "lightgbm_fase2_0_original",
+  "probabilities_source": "artifacts\\fase5\\lightgbm_fase2_0_original\\probabilidades_teste.csv",
+  "thresholds": [
+    0.47,
+    0.48,
+    0.49,
+    0.5,
+    0.51,
+    0.52,
+    0.53,
+    0.54,
+    0.55
+  ],
+  "n_rows": 5000,
+  "summary": [
+    {
+      "threshold": 0.47,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_047.csv",
+      "classe_0": 1969,
+      "classe_1": 3031,
+      "classe_0_pct": 39.38,
+      "classe_1_pct": 60.62,
+      "mudancas_vs_050": 370
+    },
+    {
+      "threshold": 0.48,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_048.csv",
+      "classe_0": 2079,
+      "classe_1": 2921,
+      "classe_0_pct": 41.58,
+      "classe_1_pct": 58.42,
+      "mudancas_vs_050": 260
+    },
+    {
+      "threshold": 0.49,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_049.csv",
+      "classe_0": 2209,
+      "classe_1": 2791,
+      "classe_0_pct": 44.18,
+      "classe_1_pct": 55.82,
+      "mudancas_vs_050": 130
+    },
+    {
+      "threshold": 0.5,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_050.csv",
+      "classe_0": 2339,
+      "classe_1": 2661,
+      "classe_0_pct": 46.78,
+      "classe_1_pct": 53.22,
+      "mudancas_vs_050": 0
+    },
+    {
+      "threshold": 0.51,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_051.csv",
+      "classe_0": 2470,
+      "classe_1": 2530,
+      "classe_0_pct": 49.4,
+      "classe_1_pct": 50.6,
+      "mudancas_vs_050": 131
+    },
+    {
+      "threshold": 0.52,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_052.csv",
+      "classe_0": 2620,
+      "classe_1": 2380,
+      "classe_0_pct": 52.4,
+      "classe_1_pct": 47.6,
+      "mudancas_vs_050": 281
+    },
+    {
+      "threshold": 0.53,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_053.csv",
+      "classe_0": 2763,
+      "classe_1": 2237,
+      "classe_0_pct": 55.26,
+      "classe_1_pct": 44.74,
+      "mudancas_vs_050": 424
+    },
+    {
+      "threshold": 0.54,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_054.csv",
+      "classe_0": 2911,
+      "classe_1": 2089,
+      "classe_0_pct": 58.22,
+      "classe_1_pct": 41.78,
+      "mudancas_vs_050": 572
+    },
+    {
+      "threshold": 0.55,
+      "arquivo": "submissions/submissao_lightgbm_fase2_0_thr_055.csv",
+      "classe_0": 3048,
+      "classe_1": 1952,
+      "classe_0_pct": 60.96,
+      "classe_1_pct": 39.04,
+      "mudancas_vs_050": 709
+    }
+  ]
+}

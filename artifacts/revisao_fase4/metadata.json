@@ -1,0 +1,28 @@
+{
+  "random_state": 42,
+  "n_splits": 5,
+  "review_scope": [
+    "sanidade_pipeline",
+    "comparacao_conjuntos",
+    "ablacao_asteriscos",
+    "comparacao_idade",
+    "auditoria_comparativa",
+    "features_raras"
+  ],
+  "models": {
+    "logistica": {
+      "solver": "liblinear",
+      "C": 1.0,
+      "max_iter": 1000
+    },
+    "random_forest": {
+      "n_estimators": 300,
+      "min_samples_leaf": 5,
+      "min_samples_split": 10,
+      "max_features": "sqrt"
+    }
+  },
+  "diagnostic_only_sets": [
+    "fase2_original_diagnostico"
+  ]
+}

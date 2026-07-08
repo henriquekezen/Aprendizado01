@@ -1,0 +1,42 @@
+{
+  "fase": 4,
+  "modelo": "LGBMClassifier",
+  "experimento": "balanceado",
+  "n_splits": 5,
+  "random_state": 42,
+  "objective": "binary",
+  "boosting_type": "gbdt",
+  "n_estimators": 1000,
+  "learning_rate": 0.05,
+  "num_leaves": 31,
+  "min_child_samples": 40,
+  "subsample": 0.85,
+  "colsample_bytree": 0.85,
+  "reg_alpha": 0.1,
+  "reg_lambda": 1.0,
+  "early_stopping_rounds": 50,
+  "best_iterations": [
+    132,
+    113,
+    67,
+    115,
+    76
+  ],
+  "input_shape": [
+    20000,
+    134
+  ],
+  "n_features": 134,
+  "final_model_trained_on_all_data": false,
+  "sensitives_used_for_training": false,
+  "lightgbm_version": "4.6.0",
+  "audit_columns": [
+    "sexo",
+    "nacionalidade",
+    "estado_onde_nasceu",
+    "faixa_etaria",
+    "regiao_reside",
+    "mora_onde_nasceu",
+    "trabalha_onde_reside"
+  ]
+}

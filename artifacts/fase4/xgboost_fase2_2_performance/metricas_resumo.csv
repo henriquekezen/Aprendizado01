@@ -1,0 +1,6 @@
+experimento,metrica,media,desvio_padrao,min,max
+xgboost_fase2_2_performance_selected,accuracy,0.6027,0.01508,0.58525,0.621
+xgboost_fase2_2_performance_selected,precision,0.594997,0.014601,0.577818,0.608715
+xgboost_fase2_2_performance_selected,recall,0.644,0.019039,0.633,0.6775
+xgboost_fase2_2_performance_selected,f1,0.618429,0.014188,0.604152,0.641268
+xgboost_fase2_2_performance_selected,roc_auc,0.646591,0.016508,0.629282,0.66445

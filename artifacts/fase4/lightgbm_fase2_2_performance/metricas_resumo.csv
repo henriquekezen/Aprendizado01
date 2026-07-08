@@ -1,0 +1,6 @@
+experimento,variante,metrica,media,desvio_padrao,min,max
+fase2_2_performance_first,original_plus_engineered_core,accuracy,0.60475,0.011197,0.594,0.62025
+fase2_2_performance_first,original_plus_engineered_core,precision,0.598073,0.011037,0.586876,0.610069
+fase2_2_performance_first,original_plus_engineered_core,recall,0.6393,0.017736,0.619,0.6665
+fase2_2_performance_first,original_plus_engineered_core,f1,0.617899,0.011499,0.608653,0.637037
+fase2_2_performance_first,original_plus_engineered_core,roc_auc,0.643818,0.01348,0.630403,0.660638

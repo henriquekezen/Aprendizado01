@@ -1,0 +1,7 @@
+grupo_etico,asterisco_performance,n_features,soma_abs_coeficiente,media_abs_coeficiente
+socioeconomica,False,66,4.945834639805629,0.07493688848190348
+operacional,False,30,2.966741755939444,0.09889139186464813
+idade_controlada,True,7,2.0064069033545406,0.28662955762207726
+perfil_residencial_familiar,False,21,1.735375594920796,0.08263693309146648
+geografia_agregada,True,5,0.540818033856676,0.10816360677133521
+estabilidade_mobilidade,True,5,0.3648483771293387,0.07296967542586774

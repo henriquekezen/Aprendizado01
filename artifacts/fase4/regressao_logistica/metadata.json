@@ -1,0 +1,28 @@
+{
+  "fase": 4,
+  "modelo": "LogisticRegression",
+  "experimento": "balanceado",
+  "n_splits": 5,
+  "random_state": 42,
+  "solver": "liblinear",
+  "penalty": "l2_default",
+  "C": 1.0,
+  "max_iter": 1000,
+  "class_weight": null,
+  "input_shape": [
+    20000,
+    134
+  ],
+  "n_features": 134,
+  "final_model_trained_on_all_data": false,
+  "sensitives_used_for_training": false,
+  "audit_columns": [
+    "sexo",
+    "nacionalidade",
+    "estado_onde_nasceu",
+    "faixa_etaria",
+    "regiao_reside",
+    "mora_onde_nasceu",
+    "trabalha_onde_reside"
+  ]
+}

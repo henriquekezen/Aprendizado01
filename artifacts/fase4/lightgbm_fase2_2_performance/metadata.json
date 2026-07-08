@@ -1,0 +1,42 @@
+{
+  "fase": 4,
+  "modelo": "LGBMClassifier",
+  "experimento": "fase2_2_performance_first",
+  "primary_variant": "original_plus_engineered_core",
+  "variant_descriptions": {
+    "all_fase2_2": "Todas as features da Fase 2.2.",
+    "original_only_inside_2_2": "Somente features equivalentes a Fase 2.0 dentro da matriz 2.2.",
+    "original_plus_engineered_core": "Fase 2.0 + features engenheiradas de renda, contato, cartoes, contas e faltantes.",
+    "drop_engineered_age_geo": "Todas as features, exceto derivadas novas de idade e geografia/estabilidade.",
+    "drop_contact_bins": "Todas as features, exceto bins redundantes de telefone/email.",
+    "drop_engineered_logs_flags": "Todas as features, exceto log1p/flags p99 das features engenheiradas."
+  },
+  "performance_first": true,
+  "ethical_final_model": false,
+  "n_splits": 5,
+  "random_state": 42,
+  "n_estimators": 1000,
+  "learning_rate": 0.05,
+  "num_leaves": 31,
+  "early_stopping_rounds": 50,
+  "best_iterations": [
+    201,
+    182,
+    156,
+    106,
+    99
+  ],
+  "input_shape_full_matrix": [
+    20000,
+    1900
+  ],
+  "n_features_full_matrix": 1900,
+  "input_shape_primary_variant": [
+    20000,
+    1884
+  ],
+  "n_features_primary_variant": 1884,
+  "final_model_trained_on_all_data": false,
+  "sensitives_may_be_present": true,
+  "lightgbm_version": "4.6.0"
+}

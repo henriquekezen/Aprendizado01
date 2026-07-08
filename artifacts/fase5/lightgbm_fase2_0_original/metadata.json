@@ -1,0 +1,123 @@
+{
+  "fase": 5,
+  "modelo": "LGBMClassifier",
+  "base": "fase2_0_original",
+  "performance_first": true,
+  "ethical_final_model": false,
+  "test_path": "data\\conjunto_de_teste (1).csv",
+  "submission_path": "submissions\\submissao_lightgbm_fase2_0_original.csv",
+  "threshold": 0.5,
+  "n_estimators": 171,
+  "n_features": 1853,
+  "train_shape": [
+    20000,
+    1853
+  ],
+  "test_shape": [
+    5000,
+    1853
+  ],
+  "prediction_distribution": [
+    {
+      "inadimplente": 0,
+      "quantidade": 2339,
+      "percentual": 46.78
+    },
+    {
+      "inadimplente": 1,
+      "quantidade": 2661,
+      "percentual": 53.22
+    }
+  ],
+  "probability_summary": [
+    {
+      "estatistica": "min",
+      "valor": 0.096698
+    },
+    {
+      "estatistica": "p25",
+      "valor": 0.404407
+    },
+    {
+      "estatistica": "media",
+      "valor": 0.497203
+    },
+    {
+      "estatistica": "mediana",
+      "valor": 0.511996
+    },
+    {
+      "estatistica": "p75",
+      "valor": 0.597707
+    },
+    {
+      "estatistica": "max",
+      "valor": 0.835071
+    }
+  ],
+  "in_sample_metrics": [
+    {
+      "metrica": "accuracy",
+      "valor": 0.6862
+    },
+    {
+      "metrica": "precision",
+      "valor": 0.674737
+    },
+    {
+      "metrica": "recall",
+      "valor": 0.719
+    },
+    {
+      "metrica": "f1",
+      "valor": 0.696166
+    },
+    {
+      "metrica": "roc_auc",
+      "valor": 0.755845
+    }
+  ],
+  "cv_metrics_reference": [
+    {
+      "experimento": "fase2_original_diagnostico",
+      "metrica": "accuracy",
+      "media": 0.604,
+      "desvio_padrao": 0.01428,
+      "min": 0.587,
+      "max": 0.62375
+    },
+    {
+      "experimento": "fase2_original_diagnostico",
+      "metrica": "precision",
+      "media": 0.597437,
+      "desvio_padrao": 0.013593,
+      "min": 0.580184,
+      "max": 0.612962
+    },
+    {
+      "experimento": "fase2_original_diagnostico",
+      "metrica": "recall",
+      "media": 0.6382,
+      "desvio_padrao": 0.023088,
+      "min": 0.609,
+      "max": 0.6715
+    },
+    {
+      "experimento": "fase2_original_diagnostico",
+      "metrica": "f1",
+      "media": 0.617,
+      "desvio_padrao": 0.01525,
+      "min": 0.603837,
+      "max": 0.640897
+    },
+    {
+      "experimento": "fase2_original_diagnostico",
+      "metrica": "roc_auc",
+      "media": 0.645096,
+      "desvio_padrao": 0.016686,
+      "min": 0.62588,
+      "max": 0.663656
+    }
+  ],
+  "lightgbm_version": "4.6.0"
+}

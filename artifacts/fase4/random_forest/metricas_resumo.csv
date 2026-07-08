@@ -1,0 +1,6 @@
+experimento,metrica,media,desvio_padrao,min,max
+balanceado,accuracy,0.58585,0.009571,0.578,0.5995
+balanceado,precision,0.579962,0.008511,0.573571,0.593078
+balanceado,recall,0.6225,0.01667,0.5995,0.6405
+balanceado,f1,0.600431,0.0114,0.586882,0.612856
+balanceado,roc_auc,0.622035,0.013125,0.607628,0.641273

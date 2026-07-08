@@ -1,0 +1,16 @@
+experimento,modelo,metrica,media,desvio_padrao,min,max,n_features,descricao,delta_accuracy_vs_faixa_etaria
+com_faixa_etaria,logistica,accuracy,0.5857,0.011695,0.57325,0.6005,134,features balanceadas atuais,0.0
+com_faixa_etaria,logistica,precision,0.582202,0.012223,0.569817,0.598049,134,features balanceadas atuais,
+com_faixa_etaria,logistica,recall,0.6078,0.013778,0.5935,0.6285,134,features balanceadas atuais,
+com_faixa_etaria,logistica,f1,0.594651,0.010558,0.58172,0.605432,134,features balanceadas atuais,
+com_faixa_etaria,logistica,roc_auc,0.618931,0.019541,0.599071,0.645755,134,features balanceadas atuais,
+com_idade_bruta,logistica,accuracy,0.58645,0.013357,0.5685,0.6035,128,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,0.00075
+com_idade_bruta,logistica,precision,0.583586,0.014216,0.564259,0.60157,128,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,
+com_idade_bruta,logistica,recall,0.6048,0.009738,0.5945,0.617,128,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,
+com_idade_bruta,logistica,f1,0.593944,0.010354,0.582285,0.607231,128,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,
+com_idade_bruta,logistica,roc_auc,0.617456,0.019257,0.595094,0.64338,128,remove faixa_etaria e adiciona idade bruta escalada dentro do fold,
+sem_idade,logistica,accuracy,0.57085,0.010263,0.5595,0.58425,127,remove faixa_etaria,-0.01485
+sem_idade,logistica,precision,0.570836,0.010788,0.557711,0.58404,127,remove faixa_etaria,
+sem_idade,logistica,recall,0.5716,0.013088,0.5555,0.5855,127,remove faixa_etaria,
+sem_idade,logistica,f1,0.571153,0.009936,0.561202,0.584769,127,remove faixa_etaria,
+sem_idade,logistica,roc_auc,0.600353,0.017632,0.583181,0.62644,127,remove faixa_etaria,

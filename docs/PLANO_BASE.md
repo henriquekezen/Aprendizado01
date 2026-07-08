@@ -7,7 +7,7 @@
 > **Versão do documento:** 1.0 — 02/07/2026
 
 ---
-
+codex resume 019f2580-dc27-77b0-918b-bdfaaef64edf
 ## 1. Objetivo do Projeto
 
 Construir um **classificador binário** que, a partir dos dados de uma solicitação de crédito, preveja se o solicitante será um **bom pagador** (honrará o pagamento) ou ficará **inadimplente** (não conseguirá pagar).

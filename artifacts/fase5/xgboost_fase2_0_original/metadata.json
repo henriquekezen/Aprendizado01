@@ -1,0 +1,125 @@
+{
+  "fase": 5,
+  "modelo": "XGBClassifier",
+  "base": "fase2_0_original",
+  "performance_first": true,
+  "ethical_final_model": false,
+  "test_path": "data\\conjunto_de_teste (1).csv",
+  "submission_path": "submissions\\submissao_xgboost_fase2_0_original.csv",
+  "threshold": 0.5,
+  "n_estimators": 717,
+  "best_iterations_cv": [
+    914,
+    872,
+    512,
+    622,
+    663
+  ],
+  "n_features": 1853,
+  "train_shape": [
+    20000,
+    1853
+  ],
+  "test_shape": [
+    5000,
+    1853
+  ],
+  "prediction_distribution": [
+    {
+      "inadimplente": 0,
+      "quantidade": 2304,
+      "percentual": 46.08
+    },
+    {
+      "inadimplente": 1,
+      "quantidade": 2696,
+      "percentual": 53.92
+    }
+  ],
+  "probability_summary": [
+    {
+      "estatistica": "min",
+      "valor": 0.116186
+    },
+    {
+      "estatistica": "p25",
+      "valor": 0.417776
+    },
+    {
+      "estatistica": "media",
+      "valor": 0.498905
+    },
+    {
+      "estatistica": "mediana",
+      "valor": 0.514055
+    },
+    {
+      "estatistica": "p75",
+      "valor": 0.587033
+    },
+    {
+      "estatistica": "max",
+      "valor": 0.910591
+    }
+  ],
+  "cv_metrics": [
+    {
+      "metrica": "accuracy",
+      "media": 0.60345,
+      "desvio_padrao": 0.018476,
+      "min": 0.58425,
+      "max": 0.623
+    },
+    {
+      "metrica": "precision",
+      "media": 0.595188,
+      "desvio_padrao": 0.018247,
+      "min": 0.576141,
+      "max": 0.614143
+    },
+    {
+      "metrica": "recall",
+      "media": 0.6482,
+      "desvio_padrao": 0.017323,
+      "min": 0.635,
+      "max": 0.678
+    },
+    {
+      "metrica": "f1",
+      "media": 0.62047,
+      "desvio_padrao": 0.01572,
+      "min": 0.605269,
+      "max": 0.642654
+    },
+    {
+      "metrica": "roc_auc",
+      "media": 0.647123,
+      "desvio_padrao": 0.017484,
+      "min": 0.628078,
+      "max": 0.667258
+    }
+  ],
+  "in_sample_metrics": [
+    {
+      "metrica": "accuracy",
+      "valor": 0.66435
+    },
+    {
+      "metrica": "precision",
+      "valor": 0.650988
+    },
+    {
+      "metrica": "recall",
+      "valor": 0.7086
+    },
+    {
+      "metrica": "f1",
+      "valor": 0.678573
+    },
+    {
+      "metrica": "roc_auc",
+      "valor": 0.73035
+    }
+  ],
+  "xgboost_version": "3.3.0"
+}

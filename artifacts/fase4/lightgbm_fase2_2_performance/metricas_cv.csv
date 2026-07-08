@@ -1,0 +1,6 @@
+experimento,variante,fold,train_size,test_size,best_iteration,accuracy,precision,recall,f1,roc_auc,tn,fp,fn,tp
+fase2_2_performance_first,original_plus_engineered_core,1,16000,4000,201,0.62025,0.610069,0.6665,0.637037,0.660638,1148,852,667,1333
+fase2_2_performance_first,original_plus_engineered_core,2,16000,4000,182,0.612,0.607796,0.6315,0.619421,0.653368,1185,815,737,1263
+fase2_2_performance_first,original_plus_engineered_core,3,16000,4000,156,0.594,0.586876,0.635,0.60999,0.630403,1106,894,730,1270
+fase2_2_performance_first,original_plus_engineered_core,4,16000,4000,106,0.602,0.598646,0.619,0.608653,0.644003,1170,830,762,1238
+fase2_2_performance_first,original_plus_engineered_core,5,16000,4000,99,0.5955,0.586976,0.6445,0.614395,0.630677,1093,907,711,1289

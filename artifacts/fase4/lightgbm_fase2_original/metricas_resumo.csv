@@ -1,0 +1,6 @@
+experimento,metrica,media,desvio_padrao,min,max
+fase2_original_diagnostico,accuracy,0.604,0.01428,0.587,0.62375
+fase2_original_diagnostico,precision,0.597437,0.013593,0.580184,0.612962
+fase2_original_diagnostico,recall,0.6382,0.023088,0.609,0.6715
+fase2_original_diagnostico,f1,0.617,0.01525,0.603837,0.640897
+fase2_original_diagnostico,roc_auc,0.645096,0.016686,0.62588,0.663656

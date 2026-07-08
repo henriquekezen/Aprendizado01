@@ -1,0 +1,8 @@
+origem,grupo_risco_performance,n_features,importancia_total,importancia_media
+engenheirada_fase2_2,demais_variaveis,31,1444.4,46.593548387096774
+original_fase2_0,demais_variaveis,117,1433.6,12.252991452991452
+original_fase2_0,geografia_proxy,186,426.4,2.29247311827957
+original_fase2_0,geografia_granular,1486,413.6,0.2783310901749664
+original_fase2_0,idade_bruta,2,360.59999999999997,180.29999999999998
+original_fase2_0,sensivel_direta,35,216.4,6.182857142857143
+original_fase2_0,geografia,27,169.0,6.2592592592592595

@@ -1,0 +1,30 @@
+{
+  "fase": 4,
+  "modelo": "RandomForestClassifier",
+  "experimento": "balanceado",
+  "n_splits": 5,
+  "random_state": 42,
+  "n_estimators": 500,
+  "max_depth": null,
+  "min_samples_leaf": 5,
+  "min_samples_split": 10,
+  "max_features": "sqrt",
+  "bootstrap": true,
+  "class_weight": null,
+  "input_shape": [
+    20000,
+    134
+  ],
+  "n_features": 134,
+  "final_model_trained_on_all_data": false,
+  "sensitives_used_for_training": false,
+  "audit_columns": [
+    "sexo",
+    "nacionalidade",
+    "estado_onde_nasceu",
+    "faixa_etaria",
+    "regiao_reside",
+    "mora_onde_nasceu",
+    "trabalha_onde_reside"
+  ]
+}
