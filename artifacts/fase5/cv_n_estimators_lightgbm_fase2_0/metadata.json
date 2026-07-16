@@ -1,0 +1,130 @@
+{
+  "modelo": "LGBMClassifier",
+  "base": "fase2_original",
+  "metric": "accuracy",
+  "threshold": 0.5,
+  "n_splits": 5,
+  "splitter": "StratifiedKFold(shuffle=True)",
+  "random_state": 42,
+  "preprocessing_fit_within_each_fold": true,
+  "dropped_columns": [
+    "id_solicitante",
+    "grau_instrucao",
+    "possui_telefone_celular"
+  ],
+  "n_estimators_candidates": [
+    130,
+    150,
+    160,
+    171,
+    185,
+    210,
+    250,
+    259,
+    260,
+    265,
+    300
+  ],
+  "raw_model_input_shape": [
+    20000,
+    38
+  ],
+  "processed_feature_counts_by_fold": {
+    "1": 1808,
+    "2": 1821,
+    "3": 1805,
+    "4": 1798,
+    "5": 1813
+  },
+  "model_parameters_fixed": {
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 40,
+    "subsample": 0.85,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0
+  },
+  "lightgbm_version": "4.6.0",
+  "results": [
+    {
+      "n_estimators": 130,
+      "cv_accuracy_mean": 0.6031,
+      "cv_accuracy_std": 0.012731,
+      "cv_accuracy_min": 0.5895,
+      "cv_accuracy_max": 0.621
+    },
+    {
+      "n_estimators": 150,
+      "cv_accuracy_mean": 0.6043,
+      "cv_accuracy_std": 0.012886,
+      "cv_accuracy_min": 0.58925,
+      "cv_accuracy_max": 0.6215
+    },
+    {
+      "n_estimators": 160,
+      "cv_accuracy_mean": 0.60485,
+      "cv_accuracy_std": 0.012928,
+      "cv_accuracy_min": 0.5915,
+      "cv_accuracy_max": 0.62325
+    },
+    {
+      "n_estimators": 171,
+      "cv_accuracy_mean": 0.60445,
+      "cv_accuracy_std": 0.013388,
+      "cv_accuracy_min": 0.5895,
+      "cv_accuracy_max": 0.62325
+    },
+    {
+      "n_estimators": 185,
+      "cv_accuracy_mean": 0.60505,
+      "cv_accuracy_std": 0.014583,
+      "cv_accuracy_min": 0.58975,
+      "cv_accuracy_max": 0.62675
+    },
+    {
+      "n_estimators": 210,
+      "cv_accuracy_mean": 0.60545,
+      "cv_accuracy_std": 0.013676,
+      "cv_accuracy_min": 0.58925,
+      "cv_accuracy_max": 0.62425
+    },
+    {
+      "n_estimators": 250,
+      "cv_accuracy_mean": 0.60545,
+      "cv_accuracy_std": 0.012121,
+      "cv_accuracy_min": 0.59175,
+      "cv_accuracy_max": 0.62375
+    },
+    {
+      "n_estimators": 259,
+      "cv_accuracy_mean": 0.60585,
+      "cv_accuracy_std": 0.0136,
+      "cv_accuracy_min": 0.58925,
+      "cv_accuracy_max": 0.62625
+    },
+    {
+      "n_estimators": 260,
+      "cv_accuracy_mean": 0.60625,
+      "cv_accuracy_std": 0.01394,
+      "cv_accuracy_min": 0.5895,
+      "cv_accuracy_max": 0.6275
+    },
+    {
+      "n_estimators": 265,
+      "cv_accuracy_mean": 0.60415,
+      "cv_accuracy_std": 0.013321,
+      "cv_accuracy_min": 0.59,
+      "cv_accuracy_max": 0.62475
+    },
+    {
+      "n_estimators": 300,
+      "cv_accuracy_mean": 0.6026,
+      "cv_accuracy_std": 0.013939,
+      "cv_accuracy_min": 0.5855,
+      "cv_accuracy_max": 0.62225
+    }
+  ]
+}

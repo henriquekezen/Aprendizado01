@@ -1,0 +1,85 @@
+{
+  "fase": 5,
+  "modelo": "LGBMClassifier",
+  "base": "fase2_0_original",
+  "test_path": "data\\conjunto_de_teste (1).csv",
+  "submission_path": "submissions\\submissao_lightgbm_fase2_0_nest_259_thr_050.csv",
+  "threshold": 0.5,
+  "n_estimators": 259,
+  "n_features": 1853,
+  "train_shape": [
+    20000,
+    1853
+  ],
+  "test_shape": [
+    5000,
+    1853
+  ],
+  "changes_vs_original_submission": 227,
+  "changes_vs_nest_250_thr_050": 60,
+  "changes_vs_nest_255_thr_050": 28,
+  "changes_vs_nest_260_thr_050": 5,
+  "changes_vs_nest_265_thr_050": 36,
+  "changes_vs_nest_300_thr_050": 121,
+  "prediction_distribution": [
+    {
+      "inadimplente": 0,
+      "quantidade": 2394,
+      "percentual": 47.88
+    },
+    {
+      "inadimplente": 1,
+      "quantidade": 2606,
+      "percentual": 52.12
+    }
+  ],
+  "probability_summary": [
+    {
+      "estatistica": "min",
+      "valor": 0.086057
+    },
+    {
+      "estatistica": "p25",
+      "valor": 0.394944
+    },
+    {
+      "estatistica": "media",
+      "valor": 0.497216
+    },
+    {
+      "estatistica": "mediana",
+      "valor": 0.509267
+    },
+    {
+      "estatistica": "p75",
+      "valor": 0.607861
+    },
+    {
+      "estatistica": "max",
+      "valor": 0.871011
+    }
+  ],
+  "in_sample_metrics": [
+    {
+      "metrica": "accuracy",
+      "valor": 0.70715
+    },
+    {
+      "metrica": "precision",
+      "valor": 0.697342
+    },
+    {
+      "metrica": "recall",
+      "valor": 0.732
+    },
+    {
+      "metrica": "f1",
+      "valor": 0.714251
+    },
+    {
+      "metrica": "roc_auc",
+      "valor": 0.78475
+    }
+  ],
+  "lightgbm_version": "4.6.0"
+}

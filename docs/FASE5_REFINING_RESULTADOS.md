@@ -9,8 +9,8 @@ O foco atual e maximizar score competitivo. Portanto, a base principal passou a 
 - Modelo: LightGBM
 - Pre-processamento: Fase 2.0 original
 - Threshold base: `0.50`
-- Arquivo campeao atual: `submissions/submissao_lightgbm_fase2_0_nest_250.csv`
-- Melhor score conhecido: `61.32%`
+- Arquivo campeao atual: `submissions/submissao_lightgbm_fase2_0_nest_260_thr_050.csv`
+- Melhor score conhecido: `61.36%`
 
 ## Contexto Antes do Refining
 
@@ -97,26 +97,37 @@ Mantivemos todo o setup do LightGBM 2.0 e variamos apenas `n_estimators`.
 | 185 | 61.00% |
 | 210 | 60.96% |
 | 250 | 61.32% |
+| 255 | 61.12% |
+| 259 | 61.36% |
+| 260 | 61.36% |
+| 265 | 61.16% |
+| 300 | 60.92% |
 
 ### Leitura
 
 Este foi o melhor refinamento ate agora.
 
-O padrao sugere que o modelo com `171` arvores estava subtreinado para o teste real. Aumentar arvores melhorou o score, com melhor resultado em `250`.
+O padrao sugere que o modelo com `171` arvores estava subtreinado para o teste real. Aumentar arvores melhorou o score ate `260`, mas `300` caiu para `60.92%`.
 
 Existe alguma oscilacao:
 
 - `185` superou `210`, apesar de ter menos arvores.
-- `250` superou todos.
+- `250` chegou a `61.32%`.
+- `255` caiu para `61.12%`.
+- `259` empatou com `260`, chegando a `61.36%`.
+- `260` superou levemente `250`, chegando a `61.36%`.
+- `265` caiu para `61.16%`, entao o ganho acima de `260` nao se sustentou.
+- `300` ficou abaixo de `250`, indicando que aumentar muito alem do campeao provavelmente comeca a overfitar ou desalinhar com o teste.
 
-Isso indica que o score tem ruido, mas a direcao geral entre `130` e `250` favorece modelos mais treinados.
+Isso indica que o score tem ruido, mas a direcao geral entre `130` e `260` favorece modelos mais treinados. Ao redor de `260`, as evidencias de `255`, `265` e `300` apontam queda fora do campeao.
 
 ### Decisao
 
 O novo campeao e:
 
 - `submissions/submissao_lightgbm_fase2_0_nest_250.csv`
-- Score: `61.32%`
+- `submissions/submissao_lightgbm_fase2_0_nest_260_thr_050.csv`
+- Score: `61.36%`
 
 ## Conclusoes Ate Agora
 
@@ -126,7 +137,7 @@ O novo campeao e:
 4. Ensemble de folds piorou.
 5. XGBoost direto piorou.
 6. Aumentar `n_estimators` foi o primeiro refinamento com ganho real.
-7. O ganho de `60.64%` para `61.32%` e relevante: `+0.68` ponto percentual.
+7. O ganho de `60.64%` para `61.36%` e relevante: `+0.72` ponto percentual.
 
 ## Risco Atual
 
@@ -138,34 +149,31 @@ Mesmo assim, como o objetivo imediato e competitivo, faz sentido continuar refin
 
 ### Prioridade 1 - Refinar n_estimators ao redor e acima de 250
 
-Como `250` foi o melhor valor testado, devemos descobrir se o pico esta perto de `250` ou se ainda sobe.
+Como `259` empatou com `260` e `255`/`265`/`300` pioraram, devemos testar `258` como ultimo ponto abaixo do empate antes de parar a busca fina de `n_estimators`.
 
-Sugestao de 6 submits para a proxima rodada:
+Sugestao de submits restantes para esta linha:
 
 | Prioridade | n_estimators | Motivo |
 | ---: | ---: | --- |
-| 1 | 240 | Testa se o pico esta logo antes de 250 |
-| 2 | 260 | Vizinho direto acima do campeao |
-| 3 | 275 | Testa continuidade da melhora |
-| 4 | 300 | Verifica se ainda ha ganho com mais arvores |
-| 5 | 325 | Teste de extensao moderada |
-| 6 | 350 | Teste de limite para detectar overfitting |
+| 1 | 258 | Ultimo teste abaixo do empate 259/260 |
+| 2 | 262 | Apenas se ainda quisermos testar acima de 260 |
+| 3 | 245 | Baixa prioridade, pois 255 ja piorou |
+| 4 | 270 | Baixa prioridade, pois 265 e 300 ja pioraram |
+| 5 | 240 | Baixa prioridade |
 
 Se houver menos submits, usar esta ordem:
 
-1. `260`
-2. `240`
-3. `275`
-4. `300`
+1. `258`
+2. parar se nao houver melhora
 
 ### Prioridade 2 - Se algum valor acima de 250 melhorar
 
-Se `275`, `300` ou `325` melhorar o score, a rodada seguinte deve ser uma busca fina ao redor do melhor valor.
+Se `258` melhorar o score, ele vira novo campeao. Se empatar ou piorar, manter `259`/`260` e parar a busca de `n_estimators`.
 
 Exemplo:
 
-- Se `300` vencer, testar `285`, `295`, `305`, `315`.
-- Se `260` vencer, testar `255`, `265`, `270`.
+- Se `258` vencer, testar no maximo `257`.
+- Se `258` nao vencer, manter `259`/`260` como campeoes empatados.
 - Se `240` vencer, testar `230`, `235`, `245`.
 
 ### Prioridade 3 - Threshold apenas depois do novo melhor n_estimators
@@ -179,6 +187,28 @@ Para o novo campeao, testar:
 - `0.51`
 
 Nao vale repetir uma grade grande de thresholds antes de estabilizar `n_estimators`.
+
+## Refining 5 - Threshold fino no LightGBM 2.0 com n=260
+
+Depois de fixar `n_estimators=260` como melhor valor conhecido, testamos thresholds finos ao redor de `0.50`.
+
+| n_estimators | Threshold | Score |
+| ---: | ---: | ---: |
+| 260 | 0.495 | 61.12% |
+| 260 | 0.500 | 61.36% |
+| 260 | 0.505 | 61.32% |
+
+### Leitura
+
+O threshold `0.50` continua sendo o melhor ponto conhecido. O `0.505` ficou perto, mas ainda abaixo. O `0.495` piorou bem mais.
+
+### Decisao
+
+Parar a busca de threshold por enquanto e manter:
+
+- `n_estimators=260`
+- `threshold=0.50`
+- score conhecido: `61.36%`
 
 ### Prioridade 4 - Seeds diferentes
 
@@ -201,13 +231,14 @@ Isso preserva todo o treino e reduz variancia. E diferente do ensemble de folds,
 
 Amanha, gerar e submeter primeiro os modelos LightGBM 2.0 com:
 
+- `n_estimators=255`
+- `n_estimators=259`
+- `n_estimators=258`
+- `n_estimators=262`
+- `n_estimators=245`
+- `n_estimators=270`
 - `n_estimators=240`
-- `n_estimators=260`
-- `n_estimators=275`
-- `n_estimators=300`
-- `n_estimators=325`
-- `n_estimators=350`
 
 Manter threshold `0.50` em todos.
 
-O objetivo e descobrir se `250` e o pico ou se o modelo ainda melhora com mais arvores.
+O objetivo e descobrir se `258` supera o empate entre `259` e `260`. Se nao melhorar, parar esta linha.

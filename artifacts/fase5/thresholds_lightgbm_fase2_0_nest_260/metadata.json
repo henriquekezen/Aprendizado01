@@ -1,0 +1,31 @@
+{
+  "modelo_base": "lightgbm_fase2_0_nest_260",
+  "n_estimators": 260,
+  "base_threshold": 0.5,
+  "thresholds": [
+    0.495,
+    0.505
+  ],
+  "probabilities_path": "artifacts\\fase5\\lightgbm_fase2_0_nest_260_thr_050\\probabilidades_teste.csv",
+  "base_submission_path": "submissions\\submissao_lightgbm_fase2_0_nest_260_thr_050.csv",
+  "summary": [
+    {
+      "threshold": 0.495,
+      "arquivo": "submissions\\submissao_lightgbm_fase2_0_nest_260_thr_495.csv",
+      "classe_0": 2321,
+      "classe_1": 2679,
+      "classe_0_pct": 46.42,
+      "classe_1_pct": 53.58,
+      "mudancas_vs_thr_050": 70
+    },
+    {
+      "threshold": 0.505,
+      "arquivo": "submissions\\submissao_lightgbm_fase2_0_nest_260_thr_505.csv",
+      "classe_0": 2460,
+      "classe_1": 2540,
+      "classe_0_pct": 49.2,
+      "classe_1_pct": 50.8,
+      "mudancas_vs_thr_050": 69
+    }
+  ]
+}

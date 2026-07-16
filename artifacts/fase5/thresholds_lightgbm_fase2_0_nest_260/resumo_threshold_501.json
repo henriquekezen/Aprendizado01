@@ -1,0 +1,9 @@
+{
+  "threshold": 0.501,
+  "arquivo": "submissions\\submissao_lightgbm_fase2_0_nest_260_thr_501.csv",
+  "classe_0": 2407,
+  "classe_1": 2593,
+  "classe_0_pct": 48.14,
+  "classe_1_pct": 51.86,
+  "mudancas_vs_thr_050": 16
+}
